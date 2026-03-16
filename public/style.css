@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    user-select: none;
+    outline: none;
+    border: none;
+    font-weight: 100;
+}
+
+.container {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(
+        darkcyan, dodgerblue
+    );
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+}
+
+header {
+    width: 100%;
+    padding: 35px 0px;
+    background: #00000059;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    h1 {
+        color: white;
+        font-size: 55px;
+    }
+}
+
+.status {
+    color: white;
+    font-size: 35px;
+    text-transform: capitalize;
+    margin-top: 50px;
+}
+
+.all {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    color: white;
+    padding: 15px 75px;
+    background: #0000005e;
+    transform: scale(1.5);
+    margin-top: 75px;
+    border-radius: 25px;
+    animation: anim 9s linear infinite;
+}
+
+@keyframes anim {
+    50% {
+        transform: scale(1.6);
+    }
+}
+
+.container {
+    gap: 55px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 75px;
+}
+
+main > form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+
+    input {
+        padding: 15px 15px;
+        /* padding-right: 135px; */
+        width: 500px;
+        font-size: 21px;
+    }
+
+    button {
+        padding: 14px 15px;
+        background: orangered;
+        color: white;
+        font-size: 21px;
+        border-radius: 10px;
+        cursor: pointer;
+        box-shadow: 0 0 3px white,0 0 3px white,0 0 3px white;
+    }
+
+    button:active{
+        box-shadow: none;
+    }
+}
+
+h2 {
+    font-size: 30px;
+}
+
+h3 {
+    font-size: 25px;
+}
+
+.hidden {
+    display: none;
+}
